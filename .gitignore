@@ -1,0 +1,14 @@
+# Jupyter 自动生成的检查点
+.ipynb_checkpoints/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+.env
+
+# IDE 配置
+.vscode/
+.idea/
